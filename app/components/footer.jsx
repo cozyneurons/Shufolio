@@ -12,24 +12,7 @@ function Footer() {
           <p className="text-sm">
             © Developer Portfolio by <Link target="_blank" href={personalData.socials.linkedin || personalData.socials.github || '#'} className="text-primary-600 font-semibold">{personalData.name}</Link>
           </p>
-          <div className="flex items-center gap-5">
-            <Link
-              target="_blank"
-              href={`${personalData.socials.github || '#'}`}
-              className="flex items-center gap-2 uppercase hover:text-primary-600 font-medium"
-            >
-              <IoStar />
-              <span>Star</span>
-            </Link>
-            <Link
-              target="_blank"
-              href={`${personalData.socials.github || '#'}`}
-              className="flex items-center gap-2 uppercase hover:text-primary-600 font-medium"
-            >
-              <CgGitFork />
-              <span>Fork</span>
-            </Link>
-          </div>
+          {/* Star and Fork options removed */}
         </div>
       </div>
     </div >

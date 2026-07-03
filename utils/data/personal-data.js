@@ -10,7 +10,7 @@ export const personalData = {
   socials: {
     email: 'shubhamamn0709@gmail.com',
     phone: '+91 8088748400',
-    resumeUrl: "",
+    resumeUrl: "https://drive.google.com/file/d/1lUYllXfqXhJLVNRpT242g1neARC4MX05/view?usp=sharing",
     github: 'https://github.com/cozyneurons',
     linkedin: 'https://linkedin.com/in/shubham3005/',
     leetcode: "https://leetcode.com/Shub_3006/",

@@ -107,7 +107,7 @@ function ContactForm() {
               All fields are required!
             </p>}
             <button
-              className="flex items-center gap-2 rounded-full bg-primary-600 px-5 md:px-12 py-2.5 md:py-3 text-center text-xs md:text-sm font-medium uppercase tracking-wider text-white no-underline transition-all duration-300 ease-out hover:bg-primary-700 hover:-translate-y-1 shadow-md"
+              className="flex items-center gap-2 rounded-full bg-[#1a1443] px-5 md:px-12 py-2.5 md:py-3 text-center text-xs md:text-sm font-medium uppercase tracking-wider text-white no-underline transition-all duration-300 ease-out hover:bg-violet-800 hover:-translate-y-1 shadow-md"
               role="button"
               onClick={handleSendMail}
               disabled={isLoading}

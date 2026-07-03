@@ -56,6 +56,22 @@ function ProjectCard({ project }) {
             <span className="text-emerald-600">'{project.role}'</span>
             <span className="text-slate-500">,</span>
           </div>
+          {project.code && (
+            <div className="ml-4 lg:ml-8 mr-2">
+              <span className="text-slate-800">code:</span>
+              <span className="text-slate-500">{` '`}</span>
+              <a href={project.code} target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:underline">{project.code}</a>
+              <span className="text-slate-500">{`',`}</span>
+            </div>
+          )}
+          {project.demo && (
+            <div className="ml-4 lg:ml-8 mr-2">
+              <span className="text-slate-800">demo:</span>
+              <span className="text-slate-500">{` '`}</span>
+              <a href={project.demo} target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:underline">{project.demo}</a>
+              <span className="text-slate-500">{`',`}</span>
+            </div>
+          )}
           <div className="ml-4 lg:ml-8 mr-2">
             <span className="text-slate-800">Description:</span>
             <span className="text-emerald-600">{' ' + project.description}</span>
