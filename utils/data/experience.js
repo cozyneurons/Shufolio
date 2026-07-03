@@ -9,6 +9,6 @@ export const experiences = [
     id: 2,
     title: 'Core Member',
     company: "DSAI Club, NIT Agartala",
-    duration: "(May 2024 - June 2026)"
+    duration: "(June 2025 - June 2026)"
   }
 ]
